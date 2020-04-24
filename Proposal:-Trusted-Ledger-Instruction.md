@@ -29,8 +29,8 @@ i1s3sig9plaintext
 
 | 指令号 | 指令名称 | 参数1      | 参数2       | 参数3      | 参数4       |
 | ------ | -------- | ---------- | ----------- | ---------- | ----------- |
-| 101    | add      | commitment | cipher text | commitment | cipher text |
-| 102    | sub      | commitment | cipher text | commitment | cipher text |
-| 103    | mul      | commitment | cipher text | commitment | cipher text |
-| 104    | ge       | commitment | cipher text | commitment | cipher text |
-| 105    | le       | commitment | cipher text | commitment | cipher text |
+| 101    | add      | commitment | cipher text | commitment2 | cipher text |
+| 102    | sub      | commitment | cipher text | commitment2 | cipher text |
+| 103    | mul      | commitment | cipher text | commitment2 | cipher text |
+| 104    | ge       | commitment | cipher text | commitment2 | cipher text |
+| 105    | le       | commitment | cipher text | commitment2 | cipher text |
