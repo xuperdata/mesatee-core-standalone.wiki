@@ -13,23 +13,24 @@
 
 ----
 
-| 指令号 | 指令名称 | 参数1（返回结果） | 参数2       | 参数3 | 参数4 |
-| ------ | -------- | ----- | ----------- | ----- | ----- |
-| 1      | enc      | sig   | plain text  |       |       |
-| 2      | dec      | sig   | cipher text |       |       |
-| 3      | aut      | sig   | cipher text | to    | kind  |
+| 指令号 | 指令名称 | 参数1 | 参数2      | 参数3       | 参数4      | 参数5                   |
+| ------ | -------- | ----- | ---------- | ----------- | ---------- | ----------------------- |
+| 1      | enc      | sig   | public key | plain text  |            |                         |
+| 2      | dec      | sig   | public key | cipher text |            |                         |
+| 3      | aut      | sig   | public key | cipher text | to address | kind(access\|ownership) |
 
 例如： 对于一个加密的请求, 签名为sig, 参数为plaintext，TEE接收到的请求信息为：
-```
+
 i1s3sig9plaintext
-```
+
 ##### 二元运算
 
 -----
 
-| 指令号 | 指令名称 | 参数1  (返回结果)    | 参数2       | 参数3       |
-| ------ | -------- | ---------- | ----------- | ----------- |
-| 101    | add      | commitment | cipher text | cipher text |
-| 102    | sub      | commitment | cipher text | cipher text |
-| 103    | mul      | commitment | cipher text | cipher text |
-
+| 指令号 | 指令名称 | 参数1      | 参数2       | 参数3      | 参数4       |
+| ------ | -------- | ---------- | ----------- | ---------- | ----------- |
+| 101    | add      | commitment | cipher text | commitment | cipher text |
+| 102    | sub      | commitment | cipher text | commitment | cipher text |
+| 103    | mul      | commitment | cipher text | commitment | cipher text |
+| 104    | ge       | commitment | cipher text | commitment | cipher text |
+| 105    | le       | commitment | cipher text | commitment | cipher text |
