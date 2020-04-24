@@ -15,9 +15,9 @@
 
 | 指令号 | 指令名称 | 参数1 | 参数2      | 参数3       | 参数4      | 参数5                   |
 | ------ | -------- | ----- | ---------- | ----------- | ---------- | ----------------------- |
-| 1      | enc      | sig   | public key | plain text  |            |                         |
-| 2      | dec      | sig   | public key | cipher text |            |                         |
-| 3      | aut      | sig   | public key | cipher text | to address | kind(access\|ownership) |
+| 1      | enc      | sigature   | public_key | {k: plain_text}  |            |                         |
+| 2      | dec      | sigature   | public_key | {k: cipher_text} |            |                         |
+| 3      | aut      | sigature   | public_key | ciphertext | to | kind(access\|ownership) |
 
 例如： 对于一个加密的请求, 签名为sig, 参数为plaintext，TEE接收到的请求信息为：
 
