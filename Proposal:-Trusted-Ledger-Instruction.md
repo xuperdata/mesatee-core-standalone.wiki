@@ -1,6 +1,6 @@
 ### 可信账本指令(Trusted Leger Instructions)设计
 
-正在设计中(Under Designing)。
+正在设计中(Under Design)。
 
 合约的c++ SDK作为用户端，TEE作为服务端，通过以下指令和数据类型作为ABI。
 
